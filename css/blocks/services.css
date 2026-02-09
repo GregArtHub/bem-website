@@ -1,0 +1,141 @@
+/* Блок: Services */
+.services {
+    padding: 120px 0;
+    background: var(--bg-light);
+}
+
+.services__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+/* Блок: Service Card */
+.service-card {
+    background: white;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border: 1px solid var(--border);
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+
+.service-card--premium {
+    border: 2px solid var(--primary);
+    position: relative;
+}
+
+.service-card__header {
+    padding: 40px 40px 30px;
+    position: relative;
+}
+
+.service-card__badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 6px 12px;
+    background: var(--accent);
+    color: white;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.service-card__badge--premium {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+.service-card__icon {
+    width: 64px;
+    height: 64px;
+    border-radius: var(--radius);
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.service-card__title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: var(--text);
+}
+
+.service-card__price {
+    margin-top: 16px;
+}
+
+.service-card__price-amount {
+    font-size: 32px;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--text), var(--text-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.service-card__body {
+    padding: 0 40px 40px;
+}
+
+.service-card__description {
+    color: var(--text-light);
+    margin-bottom: 24px;
+    line-height: 1.6;
+}
+
+.service-card__features {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.service-card__feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    color: var(--text);
+    font-weight: 500;
+    border-bottom: 1px solid var(--border);
+}
+
+.service-card__feature:last-child {
+    border-bottom: none;
+}
+
+.service-card__feature i {
+    color: var(--accent);
+    font-size: 14px;
+}
+
+.service-card__footer {
+    margin-top: 30px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .services {
+        padding: 80px 0;
+    }
+    
+    .services__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .service-card__header,
+    .service-card__body {
+        padding: 30px;
+    }
+}

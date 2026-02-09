@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEM Studio | Веб-разработка по методологии БЭМ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+</head>
+<body>
+    <!-- Блок: Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="header__nav">
+                <!-- Логотип -->
+                <a href="index.html" class="header__logo">
+                    <span class="header__logo-bracket">&lt;/&gt;</span>
+                    <span class="header__logo-text">BEM<span class="header__logo-accent">Studio</span></span>
+                </a>
+                
+                <!-- Навигация -->
+                <div class="header__menu">
+                    <a href="index.html" class="header__link header__link--active">Главная</a>
+                    <a href="about.html" class="header__link">О нас</a>
+                    <a href="services.html" class="header__link">Услуги</a>
+                    <a href="#contact" class="header__link">Контакты</a>
+                    <a href="#contact" class="button button--small button--primary">Начать проект</a>
+                </div>
+                
+                <!-- Бургер меню -->
+                <button class="header__burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Экран 1: Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <div class="hero__badge">
+                    <span class="hero__badge-text">БЭМ методология</span>
+                </div>
+                
+                <h1 class="hero__title">Создаем <span class="hero__title-highlight">цифровое</span> будущее</h1>
+                
+                <p class="hero__subtitle">
+                    Веб-разработка с применением современных методологий. БЭМ - наш подход к созданию масштабируемых проектов.
+                </p>
+                
+                <div class="hero__buttons">
+                    <a href="#services" class="button button--primary button--large">
+                        <span>Наши услуги</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="button button--outline button--large">
+                        <span>Связаться с нами</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero__code-section">
+                <div class="code-block">
+                    <div class="code-block__header">
+                        <div class="code-block__dots">
+                            <span class="code-block__dot code-block__dot--red"></span>
+                            <span class="code-block__dot code-block__dot--yellow"></span>
+                            <span class="code-block__dot code-block__dot--green"></span>
+                        </div>
+                        <div class="code-block__title">bem-example.scss</div>
+                    </div>
+                    
+                    <div class="code-block__body">
+                        <pre><code class="language-scss">/* Блок: button */
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #667eea;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+
+    /* Элемент: button__icon */
+    &__icon {
+        margin-right: 8px;
+        font-size: 16px;
+    }
+
+    /* Модификатор: button--primary */
+    &--primary {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    }
+
+    /* Модификатор: button--large */
+    &--large {
+        padding: 16px 32px;
+        font-size: 18px;
+    }
+}</code></pre>
+                    </div>
+                </div>
+                
+                <div class="hero__stats">
+                    <div class="hero__stat">
+                        <div class="hero__stat-number" data-count="150">0</div>
+                        <div class="hero__stat-label">Проектов</div>
+                    </div>
+                    <div class="hero__stat">
+                        <div class="hero__stat-number" data-count="98">0</div>
+                        <div class="hero__stat-label">Довольных клиентов</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero__scroll">
+            <div class="hero__scroll-text">Листайте вниз</div>
+            <div class="hero__scroll-icon">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Экран 2: Features -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-header__subtitle">Наши преимущества</div>
+                <h2 class="section-header__title">Почему выбирают нас</h2>
+                <p class="section-header__description">
+                    Мы сочетаем современные технологии с проверенными методологиями
+                </p>
+            </div>
+            
+            <div class="features__grid">
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="feature-card__title">Современный дизайн</h3>
+                    <p class="feature-card__description">
+                        Создаем уникальные интерфейсы, которые сочетают эстетику и функциональность, обеспечивая лучший пользовательский опыт.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="feature-card__title">Чистый код</h3>
+                    <p class="feature-card__description">
+                        Используем методологию БЭМ для создания масштабируемой и поддерживаемой кодовой базы. Каждый проект - эталон качества.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="feature-card__title">SEO оптимизация</h3>
+                    <p class="feature-card__description">
+                        Оптимизируем сайты для поисковых систем, помогая нашим клиентам занимать топовые позиции в выдаче и увеличивать трафик.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Экран 3: Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-header__subtitle">Что мы предлагаем</div>
+                <h2 class="section-header__title">Наши услуги</h2>
+                <p class="section-header__description">
+                    Полный цикл услуг по созданию и поддержке веб-проектов любой сложности
+                </p>
+            </div>
+            
+            <div class="services__grid">
+                <div class="service-card">
+                    <div class="service-card__header">
+                        <div class="service-card__icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3 class="service-card__title">Лендинг-пейдж</h3>
+                        <div class="service-card__price">от 15 000 ₽</div>
+                    </div>
+                    
+                    <div class="service-card__body">
+                        <p class="service-card__description">
+                            Одностраничный сайт для презентации продукта или услуги с высокой конверсией.
+                        </p>
+                        
+                        <ul class="service-card__features">
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Адаптивный дизайн
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> SEO оптимизация
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Аналитика Google
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Поддержка 1 месяц
+                            </li>
+                        </ul>
+                        
+                        <div class="service-card__footer">
+                            <a href="services.html#landing" class="button button--primary button--full">
+                                <span>Подробнее</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-card service-card--premium">
+                    <div class="service-card__header">
+                        <div class="service-card__badge">Премиум</div>
+                        <div class="service-card__icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3 class="service-card__title">Корпоративный сайт</h3>
+                        <div class="service-card__price">от 40 000 ₽</div>
+                    </div>
+                    
+                    <div class="service-card__body">
+                        <p class="service-card__description">
+                            Многостраничный сайт для компаний с полным представлением услуг и информации.
+                        </p>
+                        
+                        <ul class="service-card__features">
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> До 10 страниц
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Админ-панель
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Интеграция с CRM
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Поддержка 3 месяца
+                            </li>
+                        </ul>
+                        
+                        <div class="service-card__footer">
+                            <a href="services.html#corporate" class="button button--primary button--full">
+                                <span>Подробнее</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Экран 4: CTA -->
+    <section class="cta" id="contact">
+        <div class="container">
+            <div class="cta__content">
+                <h2 class="cta__title">Готовы начать свой проект?</h2>
+                <p class="cta__description">
+                    Оставьте заявку и мы свяжемся с вами в течение 1 часа для обсуждения деталей
+                </p>
+                
+                <form class="cta__form">
+                    <div class="cta__form-group">
+                        <input type="text" placeholder="Ваше имя" class="cta__input" required>
+                        <input type="email" placeholder="Email" class="cta__input" required>
+                        <input type="tel" placeholder="Телефон" class="cta__input">
+                    </div>
+                    <button type="submit" class="button button--primary button--large">
+                        <span>Начать проект</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+                
+                <div class="cta__contacts">
+                    <a href="mailto:hello@bemstudio.ru" class="cta__contact-link">
+                        <i class="fas fa-envelope"></i> hello@bemstudio.ru
+                    </a>
+                    <a href="tel:+79991234567" class="cta__contact-link">
+                        <i class="fas fa-phone"></i> +7 (999) 123-45-67
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__main">
+                    <div class="footer__info">
+                        <a href="index.html" class="footer__logo">
+                            <span class="footer__logo-bracket">&lt;/&gt;</span>
+                            <span>BEM<span class="footer__logo-accent">Studio</span></span>
+                        </a>
+                        <p class="footer__description">
+                            Современная веб-разработка с применением методологии БЭМ
+                        </p>
+                    </div>
+                    
+                    <div class="footer__nav">
+                        <div class="footer__nav-column">
+                            <h4 class="footer__nav-title">Компания</h4>
+                            <a href="about.html" class="footer__nav-link">О нас</a>
+                            <a href="#features" class="footer__nav-link">Преимущества</a>
+                            <a href="#services" class="footer__nav-link">Услуги</a>
+                        </div>
+                        
+                        <div class="footer__nav-column">
+                            <h4 class="footer__nav-title">Контакты</h4>
+                            <a href="mailto:hello@bemstudio.ru" class="footer__nav-link">hello@bemstudio.ru</a>
+                            <a href="tel:+79991234567" class="footer__nav-link">+7 (999) 123-45-67</a>
+                            <div class="footer__address">г. Москва, ул. Примерная, 10</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer__bottom">
+                    <div class="footer__copyright">
+                        © 2024 BEM Studio. Все права защищены.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключаем Prism для подсветки кода -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-scss.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

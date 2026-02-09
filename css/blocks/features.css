@@ -1,0 +1,118 @@
+/* Блок: Features */
+.features {
+    padding: 120px 0;
+    background: white;
+}
+
+.features__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+/* Блок: Feature Card */
+.feature-card {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    border: 1px solid var(--border);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: transparent;
+}
+
+.feature-card--design:hover {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.05), rgba(139, 92, 246, 0.05));
+}
+
+.feature-card--code:hover {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.05), rgba(59, 130, 246, 0.05));
+}
+
+.feature-card--seo:hover {
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.05), rgba(217, 70, 239, 0.05));
+}
+
+.feature-card__icon {
+    width: 64px;
+    height: 64px;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+
+.feature-card--design .feature-card__icon {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+}
+
+.feature-card--code .feature-card__icon {
+    background: linear-gradient(135deg, var(--accent), #3b82f6);
+    color: white;
+}
+
+.feature-card--seo .feature-card__icon {
+    background: linear-gradient(135deg, #f59e0b, #d946ef);
+    color: white;
+}
+
+.feature-card__title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: var(--text);
+}
+
+.feature-card__description {
+    color: var(--text-light);
+    margin-bottom: 24px;
+    line-height: 1.6;
+}
+
+.feature-card__technologies {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.feature-card__tech {
+    padding: 6px 12px;
+    background: var(--bg-light);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-light);
+    transition: var(--transition);
+}
+
+.feature-card:hover .feature-card__tech {
+    background: white;
+    border-color: transparent;
+    box-shadow: var(--shadow);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .features {
+        padding: 80px 0;
+    }
+    
+    .features__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .feature-card {
+        padding: 30px;
+    }
+}

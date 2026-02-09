@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас - BEM Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__logo">
+                <span class="header__logo-icon">BEM</span>
+                <span class="header__logo-text">Studio</span>
+            </div>
+            
+            <nav class="header__nav">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">Главная</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="about.html" class="nav__link nav__link--active">О нас</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="services.html" class="nav__link">Услуги</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <button class="header__menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero" style="padding: 150px 0 80px;">
+        <div class="container">
+            <div class="hero__content" style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <h1 class="hero__title">О нашей компании</h1>
+                <p class="hero__subtitle">
+                    Мы команда профессионалов, специализирующаяся на создании современных 
+                    веб-решений с применением методологии БЭМ
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="features__grid">
+                <div class="feature-card">
+                    <div class="feature-card__icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="feature-card__title">Наша миссия</h3>
+                    <p class="feature-card__text">
+                        Создавать качественные цифровые продукты, которые помогают бизнесу 
+                        развиваться в онлайн-среде, используя передовые технологии и методологии.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="feature-card__title">Наше видение</h3>
+                    <p class="feature-card__text">
+                        Стать лидерами в области веб-разработки, устанавливая новые стандарты 
+                        качества и инноваций в создании цифровых решений.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="feature-card__title">Наши ценности</h3>
+                    <p class="feature-card__text">
+                        Честность, профессионализм, инновации и долгосрочные партнерские 
+                        отношения - основа нашего подхода к работе с клиентами.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact__content">
+                <h2 class="contact__title">Хотите работать с нами?</h2>
+                <p class="contact__text">
+                    Свяжитесь с нами для обсуждения вашего проекта
+                </p>
+                <a href="mailto:info@bemstudio.ru" class="button button--large">
+                    <i class="fas fa-envelope"></i> Написать нам
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__info">
+                    <div class="footer__logo">BEM Studio</div>
+                    <p class="footer__text">
+                        Веб-разработка с применением методологии БЭМ
+                    </p>
+                </div>
+                <div class="footer__nav">
+                    <a href="index.html" class="footer__link">Главная</a>
+                    <a href="about.html" class="footer__link">О нас</a>
+                    <a href="services.html" class="footer__link">Услуги</a>
+                    <a href="#contact" class="footer__link">Контакты</a>
+                </div>
+                <div class="footer__copyright">
+                    © 2024 BEM Studio. Все права защищены.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+/* Блок: Button */
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: var(--radius);
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+    text-align: center;
+    line-height: 1;
+}
+
+.button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.button:hover::before {
+    left: 100%;
+}
+
+.button i {
+    font-size: 18px;
+    transition: var(--transition);
+}
+
+/* Модификаторы */
+.button--primary {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+}
+
+.button--primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4);
+}
+
+.button--outline {
+    background: transparent;
+    border-color: var(--border);
+    color: var(--text);
+}
+
+.button--outline:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    background: rgba(99, 102, 241, 0.05);
+}
+
+.button--small {
+    padding: 12px 24px;
+    font-size: 14px;
+}
+
+.button--large {
+    padding: 20px 40px;
+    font-size: 18px;
+}
+
+.button--full {
+    width: 100%;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .button {
+        padding: 14px 28px;
+        font-size: 15px;
+    }
+    
+    .button--large {
+        padding: 18px 32px;
+        font-size: 16px;
+    }
+}

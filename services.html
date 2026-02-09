@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - BEM Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__logo">
+                <span class="header__logo-icon">BEM</span>
+                <span class="header__logo-text">Studio</span>
+            </div>
+            
+            <nav class="header__nav">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">Главная</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="about.html" class="nav__link">О нас</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="services.html" class="nav__link nav__link--active">Услуги</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <button class="header__menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero" style="padding: 150px 0 80px;">
+        <div class="container">
+            <div class="hero__content" style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <h1 class="hero__title">Наши услуги</h1>
+                <p class="hero__subtitle">
+                    Полный спектр услуг по созданию и поддержке веб-проектов любой сложности
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <div class="services__grid">
+                <div class="service-card service-card--landing" id="landing">
+                    <div class="service-card__header">
+                        <div class="service-card__icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3 class="service-card__title">Лендинг-пейдж</h3>
+                    </div>
+                    <div class="service-card__content">
+                        <p class="service-card__text">
+                            Одностраничный сайт для презентации продукта, услуги или события. 
+                            Максимальная конверсия и понятная структура.
+                        </p>
+                        <ul class="service-card__features">
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Адаптивный дизайн под все устройства
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Базовая SEO оптимизация
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Интеграция с CRM и аналитикой
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Техническая поддержка 1 месяц
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Срок разработки: 5-7 дней
+                            </li>
+                        </ul>
+                        <div class="service-card__price">от 15 000 ₽</div>
+                        <a href="#contact" class="button button--primary button--full">Заказать</a>
+                    </div>
+                </div>
+                
+                <div class="service-card service-card--corporate" id="corporate">
+                    <div class="service-card__header">
+                        <div class="service-card__icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3 class="service-card__title">Корпоративный сайт</h3>
+                    </div>
+                    <div class="service-card__content">
+                        <p class="service-card__text">
+                            Многостраничный сайт для презентации компании, ее услуг, 
+                            команды и контактов. Современный дизайн и функциональность.
+                        </p>
+                        <ul class="service-card__features">
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> До 10 уникальных страниц
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Система управления контентом
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Интеграция с CRM и почтой
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Поддержка 3 месяца
+                            </li>
+                            <li class="service-card__feature">
+                                <i class="fas fa-check"></i> Срок разработки: 14-21 день
+                            </li>
+                        </ul>
+                        <div class="service-card__price">от 40 000 ₽</div>
+                        <a href="#contact" class="button button--primary button--full">Заказать</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact__content">
+                <h2 class="contact__title">Заказать услугу</h2>
+                <p class="contact__text">
+                    Оставьте заявку и мы свяжемся с вами для обсуждения деталей
+                </p>
+                <a href="mailto:info@bemstudio.ru" class="button button--large">
+                    <i class="fas fa-envelope"></i> info@bemstudio.ru
+                </a>
+                <a href="tel:+79991234567" class="button button--large button--outline">
+                    <i class="fas fa-phone"></i> +7 (999) 123-45-67
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__info">
+                    <div class="footer__logo">BEM Studio</div>
+                    <p class="footer__text">
+                        Веб-разработка с применением методологии БЭМ
+                    </p>
+                </div>
+                <div class="footer__nav">
+                    <a href="index.html" class="footer__link">Главная</a>
+                    <a href="about.html" class="footer__link">О нас</a>
+                    <a href="services.html" class="footer__link">Услуги</a>
+                    <a href="#contact" class="footer__link">Контакты</a>
+                </div>
+                <div class="footer__copyright">
+                    © 2024 BEM Studio. Все права защищены.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
